@@ -136,6 +136,9 @@ python --version
 
 # Paquetes instalados (en el venv de SUMO)
 pip list | grep -E "spade|sumo|traci"
+
+# run_full_sensorized.sh
+hay q cambiar las rutas y adaptarlas las ordenador personal
 ```
 
 ### Ejecución Paso a Paso
