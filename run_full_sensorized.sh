@@ -13,8 +13,8 @@
 set -e
 
 # Configuración
-SUMO_ROOT="/home/zhihuili/ain/sumo"
-EXAMPLES_DIR="$SUMO_ROOT/examples"
+SUMO_ROOT="$HOME/ain/sumo" #Adaptar la ruta 
+EXAMPLES_DIR="$SUMO_ROOT/examples" #Adaptar la ruta
 VENV_PATH="$SUMO_ROOT/.venv"
 PORT="${1:-8813}"
 
